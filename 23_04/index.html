@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<form>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="return validarLogin()">
+        <label>usuario: </label><br>
+        <input type="text" id="usuario"><br><br>
+
+        <label>senha:</label><br>
+        <input type="text" id="senha"><br><br>
+
+        <button type="submit">Entrar</button>
+    </form>
+
+    <p id="mensagem"></p>
+
+    <script>
+            function validarLogin() {
+                var usuario = document.getElementById("usuario").value;
+                var senha = document.getElementById("senha").value;
+                var mensagem = document.getElementById("mensagem");
+
+                if (usuario === "Hollow" && senha === "God") {
+                    mensagem.innerHTML = "Bem-vindo a Hallownest";
+
+                } else {
+                    mensagem.innerHTML = "usuario ou senhas moggado";
+                }
+                return false; //impedir o carregamento da pagina
+            }
+    </script>
+</body>
+</html>
